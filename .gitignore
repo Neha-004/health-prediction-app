@@ -1,0 +1,36 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.db
+*.sqlite3
+venv/
+.env
+.env.*
+
+# Flask
+
+instance/
+
+# React
+
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+*.log
+
+# Build
+
+build/
+dist/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
